@@ -1,9 +1,9 @@
-Welcome to Retry Policy Research repository. 
+# Welcome to Retry Policy Research repository. 
 
-# Repository divided to the 3 parts. <br>
-### master: [main up to date code ](https://github.com/suspicio/RetryPolicyResearch) <br>
-### local: [first version of application with self-running producer and consumer](https://github.com/suspicio/RetryPolicyResearch/tree/local) <br>
-### master-front: [client application with front-end part](https://github.com/suspicio/RetryPolicyResearch/tree/master-front) <br>
+## Repository divided to the 3 parts. <br>
+### [master](https://github.com/suspicio/RetryPolicyResearch): main up to date code <br>
+### [local](https://github.com/suspicio/RetryPolicyResearch/tree/local): first version of application with self-running producer and consumer <br>
+### [master-front](https://github.com/suspicio/RetryPolicyResearch/tree/master-front): client application with front-end part <br>
 
 # Docker run
 To run the application first is required to configure docker. <br>
@@ -24,16 +24,16 @@ To run the application first is required to configure docker. <br>
 There should similar to next image status<br>
 ![nodetool status](https://user-images.githubusercontent.com/74540366/214797160-4e273315-ff03-4849-8b00-00d1bd2443dd.png)
 <br><br>
-# Backend run<br>
+## Backend run<br>
 To run backend application you need to download [local](https://github.com/suspicio/RetryPolicyResearch/tree/local) or [master](https://github.com/suspicio/RetryPolicyResearch) repository then download graddle libraries.<br>
 
-To run it [java 11+](https://www.oracle.com/java/technologies/javase/jdk15-archive-downloads.html) version is required.<br>
+To run it [java 17+](https://www.oracle.com/java/technologies/javase/jdk15-archive-downloads.html) version is required.<br>
 
 To run application configure IntelliJ IDEA with following commands:<br>
 
 ![Spring Boot Config](https://user-images.githubusercontent.com/74540366/214797018-c6f2ba65-16ec-46d4-afa5-ec26dcd32ebe.png)
 
-# Frontend run<br>
+## Frontend run<br>
 To run frontend application you need to download [master-front](https://github.com/suspicio/RetryPolicyResearch/tree/master-front) repository.<br>
 
 [npm and nodejs(16+)](https://nodejs.org/dist/v16.16.0/) is required.<br>
