@@ -5,7 +5,8 @@
 ### [local](https://github.com/suspicio/RetryPolicyResearch/tree/local): first version of application with self-running producer and consumer <br>
 ### [master-front](https://github.com/suspicio/RetryPolicyResearch/tree/master-front): client application with front-end part <br>
 
-# Docker run
+# Application configuration guideline<br>
+## Docker run
 To run the application first is required to configure docker. <br>
 
 1. Download official [cassandra image](https://hub.docker.com/_/cassandra)<br>
