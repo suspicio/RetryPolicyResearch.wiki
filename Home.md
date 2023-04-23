@@ -2,6 +2,7 @@
 
 ## Repository divided to the 3 parts. <br>
 ### [master](https://github.com/suspicio/RetryPolicyResearch): main up to date code <br>
+### [requester](https://github.com/suspicio/RetryPolicyResearch/tree/requester): the client for creating the requests and retry requests
 ### [local](https://github.com/suspicio/RetryPolicyResearch/tree/local): first version of application with self-running producer and consumer <br>
 ### [master-front](https://github.com/suspicio/RetryPolicyResearch/tree/master-front): client application with front-end part <br>
 
